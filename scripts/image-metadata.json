@@ -1,0 +1,446 @@
+{
+  "/__l5e/assets-v1/002928e0-7dba-41d3-a994-f1532fc643dd/icon-gmail.png": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/icon-gmail-96-1791cee6ef2e.webp",
+        "width": 96,
+        "bytes": 1374
+      }
+    ]
+  },
+  "/__l5e/assets-v1/1ebbfa0d-c851-4a73-9b18-e39e73db6212/step-cart.png": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/step-cart-96-4e8a6a93332c.webp",
+        "width": 96,
+        "bytes": 2982
+      }
+    ]
+  },
+  "/__l5e/assets-v1/26e578f3-2685-493a-bab9-ff92aa52dc7c/icon-whatsapp.png": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/icon-whatsapp-96-db24e788a9df.webp",
+        "width": 96,
+        "bytes": 2550
+      }
+    ]
+  },
+  "/__l5e/assets-v1/782dcfdb-3739-4245-a885-e7a5de54bb60/step-folder.png": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/step-folder-96-88ced9820ec8.webp",
+        "width": 96,
+        "bytes": 1648
+      }
+    ]
+  },
+  "/__l5e/assets-v1/a4370a96-c881-4dc3-9e31-66585421bec5/hero-eletricistas-avatars.png": {
+    "width": 437,
+    "height": 146,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/hero-eletricistas-avatars-280-fc4fa2f897d3.webp",
+        "width": 280,
+        "bytes": 10502
+      },
+      {
+        "url": "/__l5e/optimized/hero-eletricistas-avatars-437-9af436b1f057.webp",
+        "width": 437,
+        "bytes": 20674
+      }
+    ]
+  },
+  "/__l5e/assets-v1/c999422a-6bb4-4757-b4de-15e076d7c962/banner-ainda-da-tempo.webp": {
+    "width": 600,
+    "height": 180,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/banner-ainda-da-tempo-480-ffb2e7d09a13.webp",
+        "width": 480,
+        "bytes": 11982
+      },
+      {
+        "url": "/__l5e/optimized/banner-ainda-da-tempo-600-6a5c68245d0c.webp",
+        "width": 600,
+        "bytes": 14460
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/01_Canva_08.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/01_Canva_08-480-8e1d3b5bde1f.webp",
+        "width": 480,
+        "bytes": 52818
+      },
+      {
+        "url": "/__l5e/optimized/01_Canva_08-768-52d336ffdf82.webp",
+        "width": 768,
+        "bytes": 99048
+      },
+      {
+        "url": "/__l5e/optimized/01_Canva_08-1039-d72961b9174b.webp",
+        "width": 1039,
+        "bytes": 143558
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/02_Canva_10.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/02_Canva_10-480-ed8cc45b11be.webp",
+        "width": 480,
+        "bytes": 49984
+      },
+      {
+        "url": "/__l5e/optimized/02_Canva_10-768-2fe25c5555c6.webp",
+        "width": 768,
+        "bytes": 93368
+      },
+      {
+        "url": "/__l5e/optimized/02_Canva_10-1039-68af2de76735.webp",
+        "width": 1039,
+        "bytes": 137292
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/03_Canva_14.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/03_Canva_14-480-d3554df5514d.webp",
+        "width": 480,
+        "bytes": 45528
+      },
+      {
+        "url": "/__l5e/optimized/03_Canva_14-768-166adf194f0f.webp",
+        "width": 768,
+        "bytes": 85634
+      },
+      {
+        "url": "/__l5e/optimized/03_Canva_14-1039-40876c46978e.webp",
+        "width": 1039,
+        "bytes": 125050
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/04_Canva_18.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/04_Canva_18-480-5ecade0ae7ee.webp",
+        "width": 480,
+        "bytes": 48092
+      },
+      {
+        "url": "/__l5e/optimized/04_Canva_18-768-c88769863168.webp",
+        "width": 768,
+        "bytes": 90136
+      },
+      {
+        "url": "/__l5e/optimized/04_Canva_18-1039-eef727a27067.webp",
+        "width": 1039,
+        "bytes": 134244
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/05_Canva_20.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/05_Canva_20-480-279b065272fe.webp",
+        "width": 480,
+        "bytes": 50766
+      },
+      {
+        "url": "/__l5e/optimized/05_Canva_20-768-73cc63d866c7.webp",
+        "width": 768,
+        "bytes": 91194
+      },
+      {
+        "url": "/__l5e/optimized/05_Canva_20-1039-978dc37aa538.webp",
+        "width": 1039,
+        "bytes": 132864
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/06_Canva_29.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/06_Canva_29-480-092c9e6de6b7.webp",
+        "width": 480,
+        "bytes": 53180
+      },
+      {
+        "url": "/__l5e/optimized/06_Canva_29-768-4b04ba39f68b.webp",
+        "width": 768,
+        "bytes": 97132
+      },
+      {
+        "url": "/__l5e/optimized/06_Canva_29-1039-7571aff9a6f0.webp",
+        "width": 1039,
+        "bytes": 140968
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/07_Canva_31.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/07_Canva_31-480-68950d70cd83.webp",
+        "width": 480,
+        "bytes": 44510
+      },
+      {
+        "url": "/__l5e/optimized/07_Canva_31-768-e7c199fcb373.webp",
+        "width": 768,
+        "bytes": 82050
+      },
+      {
+        "url": "/__l5e/optimized/07_Canva_31-1039-aded05cc07bc.webp",
+        "width": 1039,
+        "bytes": 122050
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/08_Canva_34.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/08_Canva_34-480-bc4b287ead44.webp",
+        "width": 480,
+        "bytes": 50392
+      },
+      {
+        "url": "/__l5e/optimized/08_Canva_34-768-5b0cd41cd088.webp",
+        "width": 768,
+        "bytes": 91100
+      },
+      {
+        "url": "/__l5e/optimized/08_Canva_34-1039-86a71bf1ee9e.webp",
+        "width": 1039,
+        "bytes": 133386
+      }
+    ]
+  },
+  "/__l5e/assets-v1/carrocel/09_Canva_35.webp": {
+    "width": 1039,
+    "height": 1513,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/09_Canva_35-480-47d9969b5769.webp",
+        "width": 480,
+        "bytes": 41240
+      },
+      {
+        "url": "/__l5e/optimized/09_Canva_35-768-2a54d89ed9c3.webp",
+        "width": 768,
+        "bytes": 75194
+      },
+      {
+        "url": "/__l5e/optimized/09_Canva_35-1039-fffb7e5d1c71.webp",
+        "width": 1039,
+        "bytes": 112920
+      }
+    ]
+  },
+  "/__l5e/assets-v1/ee08f3f4-7285-44ee-b9ab-e13e3b7b899e/step-card.png": {
+    "width": 512,
+    "height": 512,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/step-card-96-9f31ee0a97ab.webp",
+        "width": 96,
+        "bytes": 3246
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/01_Mockup_Principal_Sem_Fundo.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/01_Mockup_Principal_Sem_Fundo-480-b76b90b042c2.webp",
+        "width": 480,
+        "bytes": 52062
+      },
+      {
+        "url": "/__l5e/optimized/01_Mockup_Principal_Sem_Fundo-768-2725f7fd656e.webp",
+        "width": 768,
+        "bytes": 102898
+      },
+      {
+        "url": "/__l5e/optimized/01_Mockup_Principal_Sem_Fundo-1200-09d2300f80e3.webp",
+        "width": 1200,
+        "bytes": 190840
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/02_Bonus_WhatsApp_Sem_Fundo.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/02_Bonus_WhatsApp_Sem_Fundo-480-b38ab4058b4e.webp",
+        "width": 480,
+        "bytes": 36236
+      },
+      {
+        "url": "/__l5e/optimized/02_Bonus_WhatsApp_Sem_Fundo-768-598f66bec58e.webp",
+        "width": 768,
+        "bytes": 63314
+      },
+      {
+        "url": "/__l5e/optimized/02_Bonus_WhatsApp_Sem_Fundo-1200-4e0480509007.webp",
+        "width": 1200,
+        "bytes": 110936
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/03_Bonus_Proposta_Sem_Fundo.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/03_Bonus_Proposta_Sem_Fundo-480-3a763d0447d9.webp",
+        "width": 480,
+        "bytes": 37046
+      },
+      {
+        "url": "/__l5e/optimized/03_Bonus_Proposta_Sem_Fundo-768-cb1d4ea136d9.webp",
+        "width": 768,
+        "bytes": 66888
+      },
+      {
+        "url": "/__l5e/optimized/03_Bonus_Proposta_Sem_Fundo-1200-9cb60815022f.webp",
+        "width": 1200,
+        "bytes": 116892
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/04_Bonus_Painel_Sem_Fundo.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/04_Bonus_Painel_Sem_Fundo-480-1ce4a1e58d2b.webp",
+        "width": 480,
+        "bytes": 37464
+      },
+      {
+        "url": "/__l5e/optimized/04_Bonus_Painel_Sem_Fundo-768-e9d6326de246.webp",
+        "width": 768,
+        "bytes": 66464
+      },
+      {
+        "url": "/__l5e/optimized/04_Bonus_Painel_Sem_Fundo-1200-77122a2d327d.webp",
+        "width": 1200,
+        "bytes": 114686
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/05_Bonus_Guia_Cliente_Sem_Fundo.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/05_Bonus_Guia_Cliente_Sem_Fundo-480-cf1bb6d2e59e.webp",
+        "width": 480,
+        "bytes": 40524
+      },
+      {
+        "url": "/__l5e/optimized/05_Bonus_Guia_Cliente_Sem_Fundo-768-77e0ec67ad22.webp",
+        "width": 768,
+        "bytes": 72240
+      },
+      {
+        "url": "/__l5e/optimized/05_Bonus_Guia_Cliente_Sem_Fundo-1200-32accda3920a.webp",
+        "width": 1200,
+        "bytes": 125814
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/06_Composicao_Completa_Sem_Fundo.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/06_Composicao_Completa_Sem_Fundo-480-c6b4314f6891.webp",
+        "width": 480,
+        "bytes": 76926
+      },
+      {
+        "url": "/__l5e/optimized/06_Composicao_Completa_Sem_Fundo-768-82b7e44cba2b.webp",
+        "width": 768,
+        "bytes": 153998
+      },
+      {
+        "url": "/__l5e/optimized/06_Composicao_Completa_Sem_Fundo-1200-5ec0e98c2474.webp",
+        "width": 1200,
+        "bytes": 285892
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/Livro_3D_CIB_Sem_Fundo_Comprimido.webp": {
+    "width": 987,
+    "height": 1200,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/Livro_3D_CIB_Sem_Fundo_Comprimido-480-89dac535bbb7.webp",
+        "width": 480,
+        "bytes": 44234
+      },
+      {
+        "url": "/__l5e/optimized/Livro_3D_CIB_Sem_Fundo_Comprimido-768-77eeef4a7ac3.webp",
+        "width": 768,
+        "bytes": 79852
+      },
+      {
+        "url": "/__l5e/optimized/Livro_3D_CIB_Sem_Fundo_Comprimido-987-f655d7a06405.webp",
+        "width": 987,
+        "bytes": 107500
+      }
+    ]
+  },
+  "/__l5e/assets-v1/mockups/Selo premium de garantia de 7 dias (1).png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "url": "/__l5e/optimized/Selo-premium-de-garantia-de-7-dias-1--480-791bd34e0431.webp",
+        "width": 480,
+        "bytes": 43016
+      },
+      {
+        "url": "/__l5e/optimized/Selo-premium-de-garantia-de-7-dias-1--768-34d7e51f1758.webp",
+        "width": 768,
+        "bytes": 89802
+      },
+      {
+        "url": "/__l5e/optimized/Selo-premium-de-garantia-de-7-dias-1--1200-17258b2be9e5.webp",
+        "width": 1200,
+        "bytes": 164618
+      }
+    ]
+  }
+}
