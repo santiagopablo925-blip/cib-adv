@@ -6,6 +6,7 @@ function copyL5eAssets() {
   return {
     name: 'copy-l5e-assets',
     closeBundle() {
+      fs.copyFileSync(path.resolve(process.cwd(), '_headers'), path.resolve(process.cwd(), 'dist/_headers'));
       const src = path.resolve(process.cwd(), '__l5e');
       const dest = path.resolve(process.cwd(), 'dist/__l5e');
       if (fs.existsSync(src)) {
